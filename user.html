@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>پنل کاربری و سبد خرید | رستوران بوته</title>
+
+        <link rel="stylesheet" href="assets/css/bootstrap.rtl.min.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+    </head>
+    <body class="page-full">
+        
+        <!-- ============================== START OF HEADRER ============================== -->
+        <header class="site-header sticky-top">
+            <div class="page-wrap">
+                <div class="header-inner d-flex align-items-center justify-content-between gap-3">
+
+                    <div class="header-right-small d-flex align-items-center">
+                        <a href="index.html" class="logo-link d-flex align-items-center gap-3">
+                            <div class="logo-box logo-sm">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 21c-4.97 0-9-4.03-9-9 0-4.97 9-11 9-11s9 6.03 9 11c0 4.97-4.03 9-9 9z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 21V9"/>
+                                </svg>
+                            </div>
+                            <span class="logo-title-gold">ریشه</span>
+                        </a>
+                        <span class="header-sub">باشگاه مشتریان و پروفایل</span>
+                    </div>
+
+                    <div class="header-left-small d-flex align-items-center">
+                        <button type="button" class="icon-btn" data-bs-toggle="offcanvas" data-bs-target="#cartDrawer" aria-label="باز کردن سبد خرید">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                            </svg>
+                            <span id="cart-badge" class="cart-badge">۲</span>
+                        </button>
+
+                        <a href="index.html" class="btn-ghost">بازگشت به صفحه اصلی</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- ============================== END OF HEADRER ============================== -->
+
+
+        <!-- ============================== START OF MAIN ============================== -->
+        <main class="page-wrap user-main grow">
+            <div class="row gutter-2rem align-items-start">
+
+                <!-- سایدبار -->
+                <aside class="col-lg-3">
+                    <div class="stack-4">
+                        <div class="card-box profile-card">
+                            <div class="avatar-lg">ع</div>
+                            <h2 id="sidebar-user-name" class="profile-name">علی رضایی</h2>
+                            <p id="sidebar-user-phone" class="profile-phone" dir="ltr">۰۹۱۲ ۳۴۵ ۶۷۸۹</p>
+                            <span class="badge-gold">مشتری طلایی (۱۲۰ امتیاز)</span>
+                        </div>
+
+                        <nav class="side-nav" aria-label="بخش‌های پنل کاربری">
+                            <button type="button" data-tab="orders" class="side-tab is-active">
+                                <span>📦</span>
+                                <span>سفارش‌های من</span>
+                            </button>
+                            <button type="button" data-tab="reservations" class="side-tab">
+                                <span>📅</span>
+                                <span>میزهای رزرو شده</span>
+                            </button>
+                            <button type="button" data-tab="profile" class="side-tab">
+                                <span>👤</span>
+                                <span>اطلاعات حساب کاربری</span>
+                            </button>
+                            <button id="logout-btn" type="button" class="side-tab logout">
+                                <span>🚪</span>
+                                <span>خروج از حساب</span>
+                            </button>
+                        </nav>
+                    </div>
+                </aside>
+
+                <!-- محتوای تب‌ها -->
+                <div class="col-lg-9">
+
+                    <!-- تب ۱: سفارش‌های من -->
+                    <section id="tab-orders" class="panel-section stack-4">
+                        <div class="panel-head">
+                            <h3 class="panel-title">تاریخچه سفارش‌های آنلاین</h3>
+                            <span class="panel-note">۲ سفارش ثبت‌شده</span>
+                        </div>
+
+                        <article class="card-box order-card">
+                            <div class="order-head">
+                                <div>
+                                    <span class="order-meta">کد سفارش:</span>
+                                    <span class="order-code">#ORD-8942</span>
+                                    <span class="order-sep">|</span>
+                                    <span class="order-meta">۲۲ آبان ۱۴۰۵ - ساعت ۱۳:۴۵</span>
+                                </div>
+                                <span class="status-pill status-amber">در حال آماده‌سازی در آشپزخانه</span>
+                            </div>
+                            <div class="order-items">
+                                <p>• چلو کباب کوبیده مخصوص ریشه (۲ پرس)</p>
+                                <p>• شربت زعفران و تخم شربتی (۲ عدد)</p>
+                            </div>
+                            <div class="order-foot">
+                                <span class="order-total">مبلغ کل: ۹۴۰,۰۰۰ تومان</span>
+                                <button type="button" data-invoice="#ORD-8942" class="invoice-btn link-small">مشاهده فاکتور</button>
+                            </div>
+                        </article>
+
+                        <article class="card-box order-card is-done">
+                            <div class="order-head">
+                                <div>
+                                    <span class="order-meta">کد سفارش:</span>
+                                    <span class="order-code">#ORD-8710</span>
+                                    <span class="order-sep">|</span>
+                                    <span class="order-meta">۱۰ آبان ۱۴۰۵ - ساعت ۲۰:۳۰</span>
+                                </div>
+                                <span class="status-pill status-green">تحویل داده شده</span>
+                            </div>
+                            <div class="order-items">
+                                <p>• خورشت قورمه‌سبزی جاافتاده (۱ پرس) + سالاد شیرازی</p>
+                            </div>
+                            <div class="order-foot">
+                                <span class="order-total dark">مبلغ کل: ۳۷۰,۰۰۰ تومان</span>
+                                <button type="button" data-reorder="خورشت قورمه‌سبزی جاافتاده" class="reorder-btn btn-soft">سفارش مجدد</button>
+                            </div>
+                        </article>
+                    </section>
+
+                    <!-- تب ۲: میزهای رزرو شده -->
+                    <section id="tab-reservations" class="panel-section d-none">
+                        <div class="panel-head">
+                            <h3 class="panel-title">نوبت‌ها و میزهای رزرو شده شما</h3>
+                            <a href="index.html#reservation" class="link-terra">+ رزرو میز جدید</a>
+                        </div>
+
+                        <div id="reservations-list" class="row g-3">
+                            <div class="col-md-6">
+                                <article class="card-box res-card">
+                                    <div class="res-top">
+                                        <span class="code-badge">کد رهگیری: RSH-45210</span>
+                                        <span class="status-ok">تایید شده</span>
+                                    </div>
+                                    <h4 class="res-title">حیاط سنتی - میز ۴ نفره</h4>
+                                    <p class="res-date">تاریخ: جمعه ۲۳ آبان ۱۴۰۵ | ساعت: ۲۰:۳۰</p>
+                                    <div class="res-foot">
+                                        <button id="cancel-res-btn" type="button" class="link-terra">لغو یا تغییر زمان رزرو</button>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- تب ۳: اطلاعات حساب کاربری -->
+                    <section id="tab-profile" class="panel-section d-none">
+                        <div class="card-box profile-form-box">
+                            <h3 class="profile-form-title">ویرایش اطلاعات فردی و آدرس</h3>
+                            <form id="profile-form" class="row gutter-125">
+                                <div class="col-sm-6">
+                                    <label for="profile-name" class="field-label">نام و نام خانوادگی</label>
+                                    <input id="profile-name" type="text" required value="علی رضایی" class="field">
+                                </div>
+                                <div class="col-sm-6">
+                                    <label for="profile-phone" class="field-label">شماره همراه</label>
+                                    <input id="profile-phone" type="tel" required value="09123456789" dir="ltr" class="field align-right">
+                                </div>
+                                <div class="col-12">
+                                    <label for="profile-address" class="field-label">آدرس پیش‌فرض جهت ارسال سفارش</label>
+                                    <textarea id="profile-address" rows="3" required class="field">تهران، خیابان فرشته، کوچه نیلوفر، پلاک ۱۲، واحد ۴</textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn-terra size-form">ذخیره تغییرات</button>
+                                </div>
+                            </form>
+                        </div>
+                    </section>
+
+                </div>
+            </div>
+        </main>
+        <!-- ============================== END OF MAIN ============================== -->
+
+
+        <!-- ============================== START OF FOOTER ============================== -->
+        <footer class="footer-small" style="padding:1.5rem 0;">
+            <div class="page-wrap">
+                <div class="footer-small-inner">
+                    <span>© ۱۴۰۵ تمامی حقوق برای رستوران سنتی و مدرن «ریشه» محفوظ است.</span>
+                    <a href="index.html" class="footer-gold">بازگشت به صفحه اصلی رستوران</a>
+                </div>
+            </div>
+        </footer>
+        <!-- ============================== END OF FOOTER ============================== -->
+
+
+        <!-- ============================== START OF CART ============================== -->
+        <div class="offcanvas offcanvas-end cart-drawer" tabindex="-1" id="cartDrawer" aria-label="سبد سفارش">
+            <div class="cart-drawer-inner">
+
+                <div class="cart-head">
+                    <h3 class="cart-title">
+                        <span>سبد سفارش شما</span>
+                        <span id="drawer-cart-count" class="cart-count-badge">۲ آیتم</span>
+                    </h3>
+                    <button type="button" class="drawer-close" data-bs-dismiss="offcanvas" aria-label="بستن سبد خرید">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                    </button>
+                </div>
+
+                <div id="cart-items-container" class="cart-items">
+                    <div id="cart-empty" class="cart-empty d-none">سبد سفارش شما در حال حاضر خالی است.</div>
+
+                    <div class="cart-item" data-id="1" data-price="385000" data-qty="1">
+                        <img src="assets/images/kebab-koobideh.jpg" alt="کباب کوبیده مخصوص ریشه" class="cart-item-img">
+                        <div class="cart-item-info">
+                            <h4 class="cart-item-name">کباب کوبیده مخصوص ریشه</h4>
+                            <span class="cart-item-price">۳۸۵,۰۰۰ تومان</span>
+                        </div>
+                        <div class="qty-box">
+                            <button type="button" data-action="inc" class="qty-btn">+</button>
+                            <span class="qty-num">۱</span>
+                            <button type="button" data-action="dec" class="qty-btn">-</button>
+                        </div>
+                    </div>
+
+                    <div class="cart-item" data-id="8" data-price="85000" data-qty="1">
+                        <img src="assets/images/sharbat-zaafaran.jpg" alt="شربت زعفران و تخم شربتی" class="cart-item-img">
+                        <div class="cart-item-info">
+                            <h4 class="cart-item-name">شربت زعفران و تخم شربتی</h4>
+                            <span class="cart-item-price">۸۵,۰۰۰ تومان</span>
+                        </div>
+                        <div class="qty-box">
+                            <button type="button" data-action="inc" class="qty-btn">+</button>
+                            <span class="qty-num">۱</span>
+                            <button type="button" data-action="dec" class="qty-btn">-</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cart-foot">
+                    <div class="cart-foot-row"><span>هزینه بسته‌بندی و ارسال:</span><span>رایگان</span></div>
+                    <div class="cart-foot-row cart-sum"><span>مبلغ قابل پرداخت:</span><span id="cart-total-price" class="cart-total">۴۷۰,۰۰۰ تومان</span></div>
+                    <button id="checkout-drawer-btn" type="button" class="btn-terra size-drawer">تکمیل سفارش و اتصال به درگاه پرداخت</button>
+                </div>
+
+            </div>
+        </div>
+        <!-- ============================== END OF CART ============================== -->
+
+        <!-- ============================== START OF TOAST-BOX ============================== -->
+        <div id="toast-box" class="toast-box">
+            <div class="toast-inner">
+                <span class="toast-dot"></span>
+                <span id="toast-text">عملیات با موفقیت انجام شد</span>
+            </div>
+        </div>
+        <!-- ============================== END OF TOAST-BOX ============================== -->
+
+
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+        <script src="assets/js/script.js"></script>
+    </body>
+</html>
