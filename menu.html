@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="assets/css/bootstrap.rtl.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>منوی کامل و سفارش آنلاین | رستوران بوته</title>
+
+</head>
+<body class="page-full">
+    
+        <!-- ============================== START OF HEADRER ============================== -->
+        <header class="site-header sticky-top">
+            <div class="page-wrap">
+                <div class="header-inner d-flex align-items-center justify-content-between">
+
+                    <!-- سمت راست: لوگو + منو -->
+                    <div class="header-right d-flex align-items-center">
+                        <a href="#hero" class="logo-link d-flex align-items-center gap-3">
+                            <div class="logo-box">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 21c-4.97 0-9-4.03-9-9 0-4.97 9-11 9-11s9 6.03 9 11c0 4.97-4.03 9-9 9z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 21V9m0 6l-3.5-3.5M12 13l3.5-3.5"/>
+                                </svg>
+                            </div>
+                            <div class="d-flex flex-column">
+                                <span class="logo-title">ریشه</span>
+                                <span class="logo-sub">آشپزی اصیل ایرانی</span>
+                            </div>
+                        </a>
+
+                        <nav class="nav-links d-none d-md-flex align-items-center" aria-label="منوی اصلی">
+                            <a href="#hero" class="nav-item-link">خانه</a>
+                            <a href="#reservation" class="nav-item-link">رزرو</a>
+                            <a href="#online-order" class="nav-item-link">سفارش آنلاین</a>
+                            <a href="menu.html" class="nav-item-link">منوی کامل</a>
+                            <a href="#about" class="nav-item-link">درباره ما</a>
+                            <a href="#contact" class="nav-item-link">تماس با ما</a>
+                        </nav>
+                    </div>
+
+                    <!-- سمت چپ: سبد خرید، اینستاگرام، ورود، منوی موبایل -->
+                    <div class="header-left d-flex align-items-center">
+                        <button type="button" class="icon-btn" data-bs-toggle="offcanvas" data-bs-target="#cartDrawer" title="سبد سفارش" aria-label="سبد سفارش">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                            </svg>
+                            <span id="cart-badge" class="cart-badge">۰</span>
+                        </button>
+
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="اینستاگرام رستوران ریشه" class="icon-btn icon-btn-gold">
+                            <svg fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+
+                        <button type="button" class="btn-login" data-bs-toggle="modal" data-bs-target="#loginModal">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/>
+                            </svg>
+                            <span class="d-none d-sm-inline">ورود / ثبت‌نام</span>
+                            <span class="d-sm-none">ورود</span>
+                        </button>
+
+                        <button type="button" class="icon-btn icon-btn-menu d-md-none" data-bs-toggle="collapse" data-bs-target="#mobileMenu" aria-label="باز کردن منو">
+                            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- منوی موبایل -->
+            <div class="collapse d-md-none mobile-menu" id="mobileMenu">
+                <div class="mobile-menu-inner">
+                    <a href="#hero">خانه</a>
+                    <a href="#reservation">رزرو</a>
+                    <a href="#online-order">سفارش آنلاین</a>
+                    <a href="menu.html">منوی کامل</a>
+                    <a href="#about">درباره ما</a>
+                    <a href="#contact">تماس با ما</a>
+                    <a href="user.html" class="mobile-last">پنل کاربری و سفارش‌ها</a>
+                </div>
+            </div>
+        </header>
+        <!-- ============================== END OF HEADRER ============================== -->
+
+
+
+        <!-- ============================== START OF MENU-HERO ============================== -->
+        <section class="menu-hero">
+            <div class="page-wrap">
+                <div class="menu-hero-inner stack-4">
+                    <span class="pill-gold-border">تنوع کامل غذاهای اصیل ایرانی</span>
+                    <h1 class="menu-hero-title">منوی کامل رستوران ریشه</h1>
+                    <p class="menu-hero-text">غذاهای دلخواه خود را بر اساس دسته‌بندی، نام یا بازه قیمتی جستجو کنید و سفارش آنلاین ثبت نمایید.</p>
+                </div>
+            </div>
+        </section>
+        <!-- ============================== END OF MENU-HERO ============================== -->
+
+
+
+        <!-- ============================== START OF MAIN ============================== -->
+        <main class="page-wrap menu-main grow stack-8">
+
+            <div class="card-box filter-bar">
+                <div class="row g-3 align-items-center">
+                    <div class="col-md-6">
+                        <div class="search-wrap">
+                            <input id="menu-search" type="text" placeholder="جستجو در نام غذا یا مواد اولیه (مثلاً: زعفران، کوبیده، انار)..." class="field field-search">
+                            <svg class="search-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <select id="menu-sort" class="field-select select-lg">
+                            <option value="default">مرتب‌سازی: پیش‌فرض</option>
+                            <option value="popular">محبوب‌ترین غذاها</option>
+                            <option value="price-asc">ارزان‌ترین به گران‌ترین</option>
+                            <option value="price-desc">گران‌ترین به ارزان‌ترین</option>
+                        </select>
+                    </div>
+                    <div class="col-md-3">
+                        <label class="check-box">
+                            <input id="special-only" type="checkbox">
+                            <span>فقط پیشنهاد سرآشپز</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- تب‌های دسته‌بندی -->
+                <div id="menu-category-tabs" class="tab-row menu-tabs">
+                    <button type="button" data-cat="all" class="menu-tab is-active">همه غذاها</button>
+                    <button type="button" data-cat="appetizer" class="menu-tab">پیش‌غذا</button>
+                    <button type="button" data-cat="main" class="menu-tab">غذای اصلی (ایرانی)</button>
+                    <button type="button" data-cat="kebab" class="menu-tab">کباب‌ها</button>
+                    <button type="button" data-cat="stew" class="menu-tab">خورشت‌ها</button>
+                    <button type="button" data-cat="salad" class="menu-tab">سالاد و مخلفات</button>
+                    <button type="button" data-cat="dessert" class="menu-tab">دسر و نوشیدنی</button>
+                </div>
+            </div>
+
+            <div class="results-bar">
+                <span id="results-count">نمایش ۱۰ مورد از منو</span>
+                <button id="reset-filters-btn" type="button" class="link-terra d-none">حذف فیلترها</button>
+            </div>
+
+            <!-- MENU-GRID -->
+            <div id="menu-grid" class="row g-4">
+
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3 menu-item" data-order="1" data-id="1" data-name="کباب کوبیده مخصوص ریشه" data-desc="دو سیخ کباب کوبیده گوشت تازه گوسفندی، برنج ایرانی زعفرانی و گوجه کبابی" data-category="kebab" data-category-label="کباب‌ها" data-calories="۷۸۰ کیلوکالری" data-prep="۲۵ دقیقه" data-popular="true" data-special="true" data-price="385000" data-img="assets/images/kebab-koobideh.jpg">
+                    <article class="food-card menu-card h-100">
+                        <div>
+                            <div class="food-img-wrap clickable detail-trigger">
+                                <img src="assets/images/kebab-koobideh.jpg" alt="کباب کوبیده مخصوص ریشه">
+                                <span class="food-badge">کباب‌ها</span>
+                                <span class="chef-badge">پیشنهاد سرآشپز</span>
+                            </div>
+                            <div class="food-body">
+                                <button type="button" class="food-name-btn detail-trigger">کباب کوبیده مخصوص ریشه</button>
+                                <p class="food-desc">دو سیخ کباب کوبیده گوشت تازه گوسفندی، برنج ایرانی زعفرانی و گوجه کبابی</p>
+                            </div>
+                        </div>
+                        <div class="food-footer">
+                            <div><span class="food-price">۳۸۵,۰۰۰</span><span class="food-unit">تومان</span></div>
+                            <button type="button" class="btn-terra size-sm add-cart-btn">افزودن به سبد</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3 menu-item" data-order="2" data-id="2" data-name="جوجه کباب ترش گیلانی" data-desc="فیله مرغ مزه‌دار شده با رب انار ملس، گردو، سبزی‌های معطر شمالی و برنج" data-category="kebab" data-category-label="کباب‌ها" data-calories="۶۵۰ کیلوکالری" data-prep="۲۵ دقیقه" data-popular="true" data-special="true" data-price="345000" data-img="assets/images/joojeh-kabab.jpg">
+                    <article class="food-card menu-card h-100">
+                        <div>
+                            <div class="food-img-wrap clickable detail-trigger">
+                                <img src="assets/images/joojeh-kabab.jpg" alt="جوجه کباب ترش گیلانی">
+                                <span class="food-badge">کباب‌ها</span>
+                                <span class="chef-badge">پیشنهاد سرآشپز</span>
+                            </div>
+                            <div class="food-body">
+                                <button type="button" class="food-name-btn detail-trigger">جوجه کباب ترش گیلانی</button>
+                                <p class="food-desc">فیله مرغ مزه‌دار شده با رب انار ملس، گردو، سبزی‌های معطر شمالی و برنج</p>
+                            </div>
+                        </div>
+                        <div class="food-footer">
+                            <div><span class="food-price">۳۴۵,۰۰۰</span><span class="food-unit">تومان</span></div>
+                            <button type="button" class="btn-terra size-sm add-cart-btn">افزودن به سبد</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3 menu-item" data-order="3" data-id="3" data-name="خورشت قورمه‌سبزی جاافتاده" data-desc="سبزی سرخ‌شده معطر، گوشت گوسفندی، لوبیا قرمز و لیمو عمانی با برنج ایرانی" data-category="stew" data-category-label="خورشت‌ها" data-calories="۶۹۰ کیلوکالری" data-prep="۱۵ دقیقه" data-popular="true" data-special="false" data-price="295000" data-img="assets/images/ghormeh-sabzi.jpg">
+                    <article class="food-card menu-card h-100">
+                        <div>
+                            <div class="food-img-wrap clickable detail-trigger">
+                                <img src="assets/images/ghormeh-sabzi.jpg" alt="خورشت قورمه‌سبزی جاافتاده">
+                                <span class="food-badge">خورشت‌ها</span>
+                            </div>
+                            <div class="food-body">
+                                <button type="button" class="food-name-btn detail-trigger">خورشت قورمه‌سبزی جاافتاده</button>
+                                <p class="food-desc">سبزی سرخ‌شده معطر، گوشت گوسفندی، لوبیا قرمز و لیمو عمانی با برنج ایرانی</p>
+                            </div>
+                        </div>
+                        <div class="food-footer">
+                            <div><span class="food-price">۲۹۵,۰۰۰</span><span class="food-unit">تومان</span></div>
+                            <button type="button" class="btn-terra size-sm add-cart-btn">افزودن به سبد</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3 menu-item" data-order="4" data-id="4" data-name="خورشت فسنجان اصیل" data-desc="مغز گردوی ایرانی آسیاب‌شده، رب انار ملس و مرغ زعفرانی همراه با پلو" data-category="stew" data-category-label="خورشت‌ها" data-calories="۸۲۰ کیلوکالری" data-prep="۲۰ دقیقه" data-popular="false" data-special="true" data-price="360000" data-img="assets/images/fesenjan.jpg">
+                    <article class="food-card menu-card h-100">
+                        <div>
+                            <div class="food-img-wrap clickable detail-trigger">
+                                <img src="assets/images/fesenjan.jpg" alt="خورشت فسنجان اصیل">
+                                <span class="food-badge">خورشت‌ها</span>
+                                <span class="chef-badge">پیشنهاد سرآشپز</span>
+                            </div>
+                            <div class="food-body">
+                                <button type="button" class="food-name-btn detail-trigger">خورشت فسنجان اصیل</button>
+                                <p class="food-desc">مغز گردوی ایرانی آسیاب‌شده، رب انار ملس و مرغ زعفرانی همراه با پلو</p>
+                            </div>
+                        </div>
+                        <div class="food-footer">
+                            <div><span class="food-price">۳۶۰,۰۰۰</span><span class="food-unit">تومان</span></div>
+                            <button type="button" class="btn-terra size-sm add-cart-btn">افزودن به سبد</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3 menu-item" data-order="5" data-id="5" data-name="ته‌چین مرغ و بادمجان زعفرانی" data-desc="برنج زعفرانی قالبی با ماست چکیده، سینه مرغ ریش‌شده، زرشک و خلال پسته" data-category="main" data-category-label="غذای اصلی (ایرانی)" data-calories="۷۴۰ کیلوکالری" data-prep="۲۰ دقیقه" data-popular="true" data-special="true" data-price="320000" data-img="assets/images/tahchin.jpg">
+                    <article class="food-card menu-card h-100">
+                        <div>
+                            <div class="food-img-wrap clickable detail-trigger">
+                                <img src="assets/images/tahchin.jpg" alt="ته‌چین مرغ و بادمجان زعفرانی">
+                                <span class="food-badge">غذای اصلی (ایرانی)</span>
+                                <span class="chef-badge">پیشنهاد سرآشپز</span>
+                            </div>
+                            <div class="food-body">
+                                <button type="button" class="food-name-btn detail-trigger">ته‌چین مرغ و بادمجان زعفرانی</button>
+                                <p class="food-desc">برنج زعفرانی قالبی با ماست چکیده، سینه مرغ ریش‌شده، زرشک و خلال پسته</p>
+                            </div>
+                        </div>
+                        <div class="food-footer">
+                            <div><span class="food-price">۳۲۰,۰۰۰</span><span class="food-unit">تومان</span></div>
+                            <button type="button" class="btn-terra size-sm add-cart-btn">افزودن به سبد</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3 menu-item" data-order="6" data-id="6" data-name="کشک بادمجان سنتی" data-desc="بادمجان کبابی، کشک محلی، نعناع داغ، سیر داغ و گردوی خردشده همراه نان داغ" data-category="appetizer" data-category-label="پیش‌غذا" data-calories="۴۱۰ کیلوکالری" data-prep="۱۵ دقیقه" data-popular="true" data-special="false" data-price="145000" data-img="assets/images/kashk-bademjan.jpg">
+                    <article class="food-card menu-card h-100">
+                        <div>
+                            <div class="food-img-wrap clickable detail-trigger">
+                                <img src="assets/images/kashk-bademjan.jpg" alt="کشک بادمجان سنتی">
+                                <span class="food-badge">پیش‌غذا</span>
+                            </div>
+                            <div class="food-body">
+                                <button type="button" class="food-name-btn detail-trigger">کشک بادمجان سنتی</button>
+                                <p class="food-desc">بادمجان کبابی، کشک محلی، نعناع داغ، سیر داغ و گردوی خردشده همراه نان داغ</p>
+                            </div>
+                        </div>
+                        <div class="food-footer">
+                            <div><span class="food-price">۱۴۵,۰۰۰</span><span class="food-unit">تومان</span></div>
+                            <button type="button" class="btn-terra size-sm add-cart-btn">افزودن به سبد</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3 menu-item" data-order="7" data-id="7" data-name="سالاد شیرازی با آبغوره خانگی" data-desc="خیار، گوجه و پیاز نگینی خردشده با نعناع خشک و آبغوره طبیعی" data-category="salad" data-category-label="سالاد و مخلفات" data-calories="۱۲۰ کیلوکالری" data-prep="۱۰ دقیقه" data-popular="false" data-special="false" data-price="75000" data-img="assets/images/salad-shirazi.jpg">
+                    <article class="food-card menu-card h-100">
+                        <div>
+                            <div class="food-img-wrap clickable detail-trigger">
+                                <img src="assets/images/salad-shirazi.jpg" alt="سالاد شیرازی با آبغوره خانگی">
+                                <span class="food-badge">سالاد و مخلفات</span>
+                            </div>
+                            <div class="food-body">
+                                <button type="button" class="food-name-btn detail-trigger">سالاد شیرازی با آبغوره خانگی</button>
+                                <p class="food-desc">خیار، گوجه و پیاز نگینی خردشده با نعناع خشک و آبغوره طبیعی</p>
+                            </div>
+                        </div>
+                        <div class="food-footer">
+                            <div><span class="food-price">۷۵,۰۰۰</span><span class="food-unit">تومان</span></div>
+                            <button type="button" class="btn-terra size-sm add-cart-btn">افزودن به سبد</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3 menu-item" data-order="8" data-id="8" data-name="شربت زعفران و تخم شربتی" data-desc="نوشیدنی خنک و گوارا تهیه شده از زعفران قائنات، گلاب کاشان و تخم شربتی" data-category="dessert" data-category-label="دسر و نوشیدنی" data-calories="۱۶۰ کیلوکالری" data-prep="۵ دقیقه" data-popular="true" data-special="false" data-price="85000" data-img="assets/images/sharbat-zaafaran.jpg">
+                    <article class="food-card menu-card h-100">
+                        <div>
+                            <div class="food-img-wrap clickable detail-trigger">
+                                <img src="assets/images/sharbat-zaafaran.jpg" alt="شربت زعفران و تخم شربتی">
+                                <span class="food-badge">دسر و نوشیدنی</span>
+                            </div>
+                            <div class="food-body">
+                                <button type="button" class="food-name-btn detail-trigger">شربت زعفران و تخم شربتی</button>
+                                <p class="food-desc">نوشیدنی خنک و گوارا تهیه شده از زعفران قائنات، گلاب کاشان و تخم شربتی</p>
+                            </div>
+                        </div>
+                        <div class="food-footer">
+                            <div><span class="food-price">۸۵,۰۰۰</span><span class="food-unit">تومان</span></div>
+                            <button type="button" class="btn-terra size-sm add-cart-btn">افزودن به سبد</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3 menu-item" data-order="9" data-id="9" data-name="باقالی‌پلو با ماهیچه گوسفندی" data-desc="ماهیچه گوسفندی آرام‌پز شده با ادویه‌های معطر و باقالی‌پلو با شوید تازه و زعفران" data-category="main" data-category-label="غذای اصلی (ایرانی)" data-calories="۸۹۰ کیلوکالری" data-prep="۲۰ دقیقه" data-popular="true" data-special="true" data-price="490000" data-img="assets/images/baghali-polo.jpg">
+                    <article class="food-card menu-card h-100">
+                        <div>
+                            <div class="food-img-wrap clickable detail-trigger">
+                                <img src="assets/images/baghali-polo.jpg" alt="باقالی‌پلو با ماهیچه گوسفندی">
+                                <span class="food-badge">غذای اصلی (ایرانی)</span>
+                                <span class="chef-badge">پیشنهاد سرآشپز</span>
+                            </div>
+                            <div class="food-body">
+                                <button type="button" class="food-name-btn detail-trigger">باقالی‌پلو با ماهیچه گوسفندی</button>
+                                <p class="food-desc">ماهیچه گوسفندی آرام‌پز شده با ادویه‌های معطر و باقالی‌پلو با شوید تازه و زعفران</p>
+                            </div>
+                        </div>
+                        <div class="food-footer">
+                            <div><span class="food-price">۴۹۰,۰۰۰</span><span class="food-unit">تومان</span></div>
+                            <button type="button" class="btn-terra size-sm add-cart-btn">افزودن به سبد</button>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4 col-xl-3 menu-item" data-order="10" data-id="10" data-name="میرزاقاسمی ذغالی" data-desc="بادمجان کبابی روی آتش، سیر تازه، گوجه فرنگی، تخم‌مرغ و نان سنگک داغ" data-category="appetizer" data-category-label="پیش‌غذا" data-calories="۳۸۰ کیلوکالری" data-prep="۱۵ دقیقه" data-popular="false" data-special="false" data-price="155000" data-img="assets/images/kashk-bademjan.jpg">
+                    <article class="food-card menu-card h-100">
+                        <div>
+                            <div class="food-img-wrap clickable detail-trigger">
+                                <img src="assets/images/kashk-bademjan.jpg" alt="میرزاقاسمی ذغالی">
+                                <span class="food-badge">پیش‌غذا</span>
+                            </div>
+                            <div class="food-body">
+                                <button type="button" class="food-name-btn detail-trigger">میرزاقاسمی ذغالی</button>
+                                <p class="food-desc">بادمجان کبابی روی آتش، سیر تازه، گوجه فرنگی، تخم‌مرغ و نان سنگک داغ</p>
+                            </div>
+                        </div>
+                        <div class="food-footer">
+                            <div><span class="food-price">۱۵۵,۰۰۰</span><span class="food-unit">تومان</span></div>
+                            <button type="button" class="btn-terra size-sm add-cart-btn">افزودن به سبد</button>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- پیام نبودن نتیجه -->
+                <div id="menu-empty" class="col-12 d-none">
+                    <div class="empty-box">
+                        <p class="empty-title">غذایی مطابق فیلترهای شما پیدا نشد</p>
+                        <p class="empty-text">عبارت جستجو یا دسته‌بندی انتخابی را تغییر دهید.</p>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+        <!-- ============================== START OF MAIN ============================== -->
+        
+
+        <!-- ============================== START OF FOOTER ============================== -->
+        <footer class="site-footer">
+            <div class="page-wrap">
+                <div class="footer-top row g-5">
+
+                    <div class="col-md-6 col-lg-3">
+                        <div class="stack-4">
+                            <div class="footer-brand">
+                                <div class="logo-box logo-sm">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 21c-4.97 0-9-4.03-9-9 0-4.97 9-11 9-11s9 6.03 9 11c0 4.97-4.03 9-9 9z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 21V9"/>
+                                    </svg>
+                                </div>
+                                <span class="logo-title">ریشه</span>
+                            </div>
+                            <p class="footer-text">رستوران سنتی و مدرن ایرانی «ریشه»؛ میزبان لحظات ناب شما با اصیل‌ترین طعم‌های ایرانی، فضای دلنشین و مهمان‌نوازی گرم.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3">
+                        <h4 class="footer-heading">دسترسی سریع</h4>
+                        <ul class="footer-list">
+                            <li><a href="#hero">صفحه خانه</a></li>
+                            <li><a href="#reservation">رزرو آنلاین میز</a></li>
+                            <li><a href="#online-order">سفارش آنلاین غذا</a></li>
+                            <li><a href="menu.html">منوی کامل</a></li>
+                            <li><a href="#about">درباره ریشه</a></li>
+                            <li><a href="#contact">تماس با ما</a></li>
+                            <li><a href="user.html" class="footer-panel-link">باشگاه مشتریان (پنل کاربری)</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3">
+                        <h4 class="footer-heading">ارتباط با ما</h4>
+                        <ul class="footer-list contact-list">
+                            <li>تهران، خیابان فرشته، نبش کوچه باغ</li>
+                            <li dir="ltr" class="text-end-fix" style="text-align:right;">تلفن: ۰۲۱ - ۲۲۴۵ ۸۹۱۰</li>
+                            <li>ایمیل: info@risheh-restaurant.ir</li>
+                            <li>همه‌روزه از ساعت ۱۲:۰۰ تا ۲۳:۳۰</li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3">
+                        <h4 class="footer-heading">ما را دنبال کنید</h4>
+                        <p class="social-text">از منوهای فصلی، تخفیف‌های ویژه و مراسم‌های موسیقی زنده مطلع شوید.</p>
+                        <div class="d-flex align-items-center gap-3">
+                            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="اینستاگرام" class="social-btn">
+                                <svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                            </a>
+                            <a href="https://t.me" target="_blank" rel="noopener noreferrer" aria-label="تلگرام" class="social-btn">
+                                <svg fill="currentColor" viewBox="0 0 24 24"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">© ۱۴۰۵ تمامی حقوق برای رستوران سنتی و مدرن «ریشه» محفوظ است.</div>
+            </div>
+        </footer>
+        <!-- ============================== END OF FOOTER ============================== -->
+        
+        
+        <!-- ============================== START OF FOOD-DETAIIL-MODAL ============================== -->
+        <div class="modal fade" id="foodDetailModal" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered detail-dialog">
+                <div class="modal-content detail-box">
+                    <button type="button" class="modal-close-white" data-bs-dismiss="modal" aria-label="بستن جزئیات">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                    </button>
+                    <div id="food-detail-content"></div>
+                </div>
+            </div>
+        </div>
+        <!-- ============================== END OF FOOD-DETAIIL-MODAL ============================== -->
+       
+       
+        <!-- ============================== START OF CART ============================== -->
+        <div class="offcanvas offcanvas-end cart-drawer" tabindex="-1" id="cartDrawer" aria-label="سبد سفارش">
+            <div class="cart-drawer-inner">
+
+                <div class="cart-head">
+                    <h3 class="cart-title">
+                        <span>سبد سفارش شما</span>
+                        <span id="drawer-cart-count" class="cart-count-badge">۰ آیتم</span>
+                    </h3>
+                    <button type="button" class="drawer-close" data-bs-dismiss="offcanvas" aria-label="بستن سبد خرید">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                    </button>
+                </div>
+
+                <div id="cart-items-container" class="cart-items">
+                    <div id="cart-empty" class="cart-empty">سبد سفارش شما در حال حاضر خالی است.</div>
+                </div>
+
+                <div class="cart-foot">
+                    <div class="cart-foot-row"><span>هزینه بسته‌بندی و ارسال:</span><span>رایگان</span></div>
+                    <div class="cart-foot-row cart-sum"><span>مبلغ قابل پرداخت:</span><span id="cart-total-price" class="cart-total">۰ تومان</span></div>
+                    <a href="checkout.html" class="btn-terra size-drawer">ادامه و تکمیل خرید</a>
+                </div>
+
+            </div>
+        </div>
+        <!-- ============================== END OF CART ============================== -->
+
+
+        <!-- ============================== START OF TOAST-BOX ============================== -->
+        <div id="toast-box" class="toast-box">
+            <div class="toast-inner">
+                <span class="toast-dot"></span>
+                <span id="toast-text">عملیات با موفقیت انجام شد</span>
+            </div>
+        </div>
+        <!-- ============================== START OF TOAST-BOX ============================== -->
+
+
+    </body>
+</html>
