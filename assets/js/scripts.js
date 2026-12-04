@@ -1,5 +1,5 @@
 // =====================================================
-// script.js - جاوااسکریپت همه صفحات رستوران ریشه
+// script.js - جاوااسکریپت همه صفحات رستوران بوته
 // هر بخش فقط وقتی اجرا می‌شود که المنت‌های همان صفحه وجود داشته باشند
 // =====================================================
 
@@ -357,7 +357,7 @@ function setupHomeForms() {
     document.getElementById('contact-form').addEventListener('submit', function (e) {
         e.preventDefault();
         this.reset();
-        showToast('پیام شما با موفقیت برای مدیریت رستوران ریشه ارسال شد.');
+        showToast('پیام شما با موفقیت برای مدیریت رستوران بوته ارسال شد.');
     });
 
     document.getElementById('checkout-btn').addEventListener('click', function () {
